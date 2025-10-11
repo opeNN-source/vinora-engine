@@ -88,7 +88,7 @@ assets directories (bg, cg, conf, video, etc).
 Obvious question is *why we didn't make general `audio/` and `video/` 
 directories?*
 
-Well, in Vinora Screenplay to put image on a screen you write something
+Well, in Vinora Screenplay to play some music you write something
 like this:
 
 `[](music/home.mp3)`
