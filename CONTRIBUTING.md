@@ -21,7 +21,7 @@ Don't afraid to ask silly questions :)
 All project files should follow [CONVENTIONS.md](CONVENTIONS.md) please,
 read them carefully.
 
-### Basics of Git (and git.parthen.site)
+### Git workflow
 [...]
 
 ### Development 
