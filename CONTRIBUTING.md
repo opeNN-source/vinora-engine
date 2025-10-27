@@ -3,7 +3,7 @@ Firstly -- thank you for your interest in this project!
 We deeply appreciate any reasonable help.
 
 If you have any questions feel free to e-mail me: `parthen [@] riseup.net`
-or telegram me: [@parthen](t.me/parthen)
+or telegram me: [@parthen](https://t.me/parthen)
 
 ### Preamble 
 This is *private* git repository. That means me (Evgeniy "Parthen" Parfenyuk)
