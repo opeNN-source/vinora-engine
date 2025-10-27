@@ -134,5 +134,3 @@ behaviour.
 And the only way how Vinora can distinguish `music` from `sound` or `sprite` 
 from `bg` is by parsing their directory name.
 
-
-### Vinora Script overview
