@@ -26,6 +26,7 @@ read them carefully.
 
 ### Development 
 Development is going primary on [git.parthen.site](https://git.parthen.site).
+(With mirror on Github)
 You can't register an account without approval: email me 
 (`parthen [@] riseup.net`) with your preferable login.
 
