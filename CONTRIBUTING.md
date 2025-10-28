@@ -9,6 +9,9 @@ or telegram me: [@parthen](https://t.me/parthen)
 This is *private* git repository. That means me (Evgeniy "Parthen" Parfenyuk)
 and only me own this website (git.parthen.site) and git server.
 
+(And yeah, if you seeing this on Github -- it's just a mirror, all of 
+development goes [here](https://git.parthen.site)).
+
 If you don't agree with my rules -- all of Vinora Project programs are free 
 as in freedom, so make your own fork (on *your* site) and your own rules.
 
