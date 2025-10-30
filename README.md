@@ -37,8 +37,8 @@ in repo (external/raylib/src/), and `make` trying to build it by default.
 So, if you have an error you need some OS-specific additional steps. 
 Read them here:
 
-    - [Linux](docs/working_from_Linux.md)
-    - [MacOS](docs/working_from_MacOS.md)
+    - [Linux](docs/working_from_linux.md)
+    - [MacOS](docs/working_from_macos.md)
     - Windows
     - ChromeOS
     - FreeBSD
