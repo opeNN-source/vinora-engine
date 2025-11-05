@@ -227,6 +227,25 @@ We can also change color (both for names and text).
 In-game, names would also be replaced.
 
 ### 3.2.3 Chapter screen chunk
-[...]
+Chapter screen chunks are working like Markdown headers:
+
+```markdown
+1   # Header 1
+2   ## Header 2
+3   ### Header 3
+4   #### Header 4
+5   ##### Header 5
+6   ###### Header 6
+```
+
+```HTML
+1   <h1>Header 1</h1> 
+2   <h2>Header 2</h2> 
+3   <h3>Header 3</h3>
+4   <h4>Header 4</h4>
+5   <h5>Header 5</h5>
+6   <h6>Header 6</h6>
+```
+In-game, it would be chapter screen.
 
 ## 3.3 Inline parser
