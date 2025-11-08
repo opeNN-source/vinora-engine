@@ -248,7 +248,7 @@ Chapter screen chunks are working like Markdown headers:
 ```
 In-game, it would be chapter screen.
 
-### 3.2.4 Goto chunk
+### 3.2.4 Link chunk
 Goto statements considered harmful since 
 [1968](https://dl.acm.org/doi/epdf/10.1145/362929.362947). 
 
@@ -262,7 +262,7 @@ Good news is we can easily avoid them by using Markdown links:
 3   [Non-obligatory description](next_day.vnrs)
 ```
 
-This is how we can go from one file from another. Writing anything *after*
+This is how we can go from one file to another. Writing anything *after*
 is kinda useless, since it can't be viewed anyway.
 ```
 
