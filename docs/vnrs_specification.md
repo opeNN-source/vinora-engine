@@ -249,7 +249,7 @@ Chapter screen chunks are working like Markdown headers:
 In-game, it would be chapter screen.
 
 ### 3.2.4 Link chunk
-Goto statements considered harmful since 
+Goto statements are considered harmful since 
 [1968](https://dl.acm.org/doi/epdf/10.1145/362929.362947). 
 
 Well, **sometimes** they are useful. More often they are harmful. 
@@ -278,12 +278,12 @@ With bullet points and link we can give player a choice:
 ```
 
 In Markdown, it doesn't matter which sign you use (+ / * / +), but 
-in Vinora Screenplay they have it's own functionality:
+in Vinora Screenplay they have their own functionality:
 
-'+' is for ordinary choices
+'+' is for ordinary choices  
 '-' is for blocked choices. They are viewable but can't be chosen. It's
-useful for planning future chapters.
-'\*' is for hidden choices. They are only viewable if the condition in
+useful for planning future chapters.  
+'\*' is for hidden choices. They are only viewable if the condition in  
 {} brackets is true.
 
 
