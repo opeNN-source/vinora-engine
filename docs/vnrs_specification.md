@@ -350,4 +350,15 @@ Syntax is double curlies:
 1  {{NVL}}
 ```
 
+### 3.2.10 Literal chunk
+
+If you want dialog chunk to have no inline markup, you can wrap
+it with triple graves:
+
+```
+1  ```
+2  **This text will _be_ *printed* as it is**.
+3  ```
+```
+
 ## 3.3 Inline parser
